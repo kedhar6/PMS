@@ -1,0 +1,135 @@
+/* CPMS custom styles */
+
+:root{
+    --primary: #2563eb; /* blue */
+    --muted: #6b7280;
+    --card-shadow: 0 8px 24px rgba(15,23,42,0.06);
+}
+
+/* Modern card look */
+.card {
+    border: none;
+    border-radius: 12px;
+    box-shadow: var(--card-shadow);
+}
+
+.card .card-header {
+    background: linear-gradient(135deg, rgba(255,255,255,0.6), rgba(255,255,255,0.4));
+    backdrop-filter: blur(6px);
+}
+
+.btn-primary {
+    background-color: var(--primary);
+    border-color: var(--primary);
+}
+
+.hover-shadow:hover {
+    transform: translateY(-4px);
+    transition: transform 200ms ease, box-shadow 200ms ease;
+    box-shadow: 0 12px 30px rgba(15,23,42,0.08);
+}
+
+/* Glassmorphism inputs */
+.form-control {
+    border-radius: 8px;
+}
+
+/* small responsive tweaks */
+@media (max-width: 768px) {
+    .container { padding-left: 12px; padding-right: 12px; }
+}
+:root{
+    --primary:#0d6efd; /* bootstrap primary */
+    --muted:#6c757d;
+    --card-bg:#ffffff;
+    --page-bg:#f7f9fc;
+}
+
+html,body{
+    height:100%;
+    background:var(--page-bg);
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+    color:#212529;
+}
+
+.navbar-brand{
+    font-weight:700;
+    letter-spacing:0.6px;
+}
+
+.navbar .nav-link{
+    color:rgba(255,255,255,0.95);
+}
+.navbar .nav-link.active{
+    background:rgba(255,255,255,0.12);
+    border-radius:6px;
+}
+
+/* Main content tweaks */
+main.container{
+    max-width:1100px;
+}
+
+.card{
+    border:0;
+    border-radius:10px;
+    box-shadow:0 6px 18px rgba(20,40,80,0.06);
+}
+
+.card-header{
+    background:transparent;
+    border-bottom:0;
+    font-weight:600;
+}
+
+.btn-primary{
+    background:var(--primary);
+    border-color:var(--primary);
+    box-shadow:0 6px 18px rgba(13,110,253,0.12);
+}
+
+/* Forms */
+.form-control:focus{
+    box-shadow:0 0 0 0.2rem rgba(13,110,253,0.12);
+    border-color:var(--primary);
+}
+
+/* Opportunity list item */
+.opportunity-item{
+    padding:18px;
+    margin-bottom:12px;
+    background:linear-gradient(180deg, #ffffff 0%, #fbfdff 100%);
+    border-radius:8px;
+}
+
+.status-badge{
+    font-size:12px;
+    padding:6px 10px;
+    border-radius:999px;
+}
+
+/* Footer improvements */
+footer{
+    border-top:1px solid rgba(255,255,255,0.06);
+}
+footer a{
+    text-decoration:none;
+}
+
+/* Responsive helpers */
+@media (max-width:768px){
+    .navbar .navbar-brand{font-size:1.05rem}
+    main.container{padding-left:12px;padding-right:12px}
+}
+
+/* Small utility */
+.muted-small{color:var(--muted);font-size:0.95rem}
+
+.card-compact .card-body{padding:12px}
+
+/* Subtle table striping override */
+table.table tbody tr:nth-child(odd){background:#ffffff}
+table.table tbody tr:nth-child(even){background:#fbfcff}
+
+/* Make images responsive */
+img.img-fluid{max-height:220px;object-fit:cover}
